@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { achievements } from "../../data/experience";
+import { achievements, recognitions } from "../../data/experience";
 
 const Impact = () => {
   return (
@@ -45,6 +45,44 @@ const Impact = () => {
             <p className="mt-2 text-sm leading-6 text-zinc-400">{item.label}</p>
           </motion.article>
         ))}
+      </div>
+
+      <div className="mt-10">
+        <div className="mb-5">
+          <p className="text-xs uppercase tracking-[0.25em] text-violet-300">
+            Recognition & milestones
+          </p>
+          <h3 className="mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
+            Recognition along the way.
+          </h3>
+        </div>
+
+        <div className="grid gap-3 lg:grid-cols-3">
+          {recognitions.map((item, index) => (
+            <motion.article
+              key={item.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
+              transition={{
+                duration: 0.45,
+                delay: index * 0.1,
+                ease: "easeOut",
+              }}
+              className="rounded-2xl border border-white/10 bg-white/[0.02] p-5"
+            >
+              <p className="text-xs font-medium uppercase tracking-[0.15em] text-violet-300">
+                {item.date}
+              </p>
+              <h4 className="mt-3 font-semibold text-zinc-100">
+                {item.title}
+              </h4>
+              <p className="mt-2 text-sm leading-6 text-zinc-400">
+                {item.description}
+              </p>
+            </motion.article>
+          ))}
+        </div>
       </div>
     </section>
   );
