@@ -32,11 +32,11 @@ export const skillGroups = [
   },
   {
     title: "Backend",
-    values: "Spring Boot, Spring Data JPA, REST APIs, JWT",
+    values: "Spring Boot, Spring Data JPA, REST APIs, OpenAPI, Swagger, Maven, JWT, Microservices",
   },
   {
     title: "Testing",
-    values: "Vitest, React Testing Library, JUnit, Mockito",
+    values: "Vitest, React Testing Library, Jest, JUnit, Mockito, SonarQube",
   },
   {
     title: "Data",
@@ -44,7 +44,15 @@ export const skillGroups = [
   },
   {
     title: "Delivery",
-    values: "AWS, Docker, GitHub Actions, CI/CD, Datadog",
+    values: "AWS, AWS CodePipeline, Docker, GitHub Actions, CI/CD, Datadog, Splunk",
+  },
+  {
+    title: "Engineering Tools",
+    values: "Git, GitHub, Bitbucket, Postman, JIRA, Webpack, Vite",
+  },
+  {
+    title: "AI Tools",
+    values: "GitHub Copilot, Claude, ChatGPT, Gemini",
   },
 ];
 
