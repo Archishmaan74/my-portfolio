@@ -44,6 +44,11 @@ export const experience = [
       "LaunchDarkly",
       "Datadog",
       "WCAG",
+      "Maven",
+      "Swagger",
+      "Microservices",
+      "JIRA",
+      "Splunk",
     ],
   },
   {
@@ -114,6 +119,27 @@ export const experience = [
       "CRUD",
       "Local Storage",
     ],
+  },
+];
+
+export const recognitions = [
+  {
+    title: "ACE Award – AI Productivity Catalyst",
+    date: "November 2026",
+    description:
+      "Recognized for maximizing work quality and productivity while minimizing AI credit usage.",
+  },
+  {
+    title: "Promotion",
+    date: "November 2025",
+    description:
+      "Promoted from Associate Software Engineer to Packaged App Development Analyst for consistent high performance.",
+  },
+  {
+    title: "Star Performer Award",
+    date: "September 2024",
+    description:
+      "Recognized by the client for exceptional contributions and proactive problem-solving.",
   },
 ];
 
