@@ -4,7 +4,7 @@ export const projects = [
     type: "FULL-STACK APPLICATION",
     name: "ArchBlog",
     description:
-      "A full-stack blogging platform where users can publish, manage, and share posts. Features JWT authentication, email-based password recovery, responsive layouts, theme switching, and robust API error handling, backed by Spring Boot and PostgreSQL.",
+      "A full-stack blogging platform built with React, TypeScript, Java, Spring Boot, and PostgreSQL. Features JWT authentication, REST APIs with Spring Data JPA, Redux Toolkit and RTK Query for CRUD workflows, email-based password recovery, theme switching, and robust API error handling. Frontend test coverage exceeds 96%, with backend services tested using JUnit and Mockito.",
     stack: [
       "React",
       "TypeScript",
@@ -12,6 +12,11 @@ export const projects = [
       "PostgreSQL",
       "Redux Toolkit",
       "Vitest",
+      "React Testing Library",
+      "JUnit",
+      "Mockito",
+      "Docker",
+      "GitHub Actions",
     ],
     image:
       "https://github.com/user-attachments/assets/7524d36e-625c-4782-9d69-8f9fb3461e50",
