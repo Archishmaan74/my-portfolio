@@ -5,7 +5,7 @@ export const personal = {
   location: "Pune, India",
   availability: "Open to opportunities",
   introduction:
-    "I’m a software engineer at Accenture working across React, TypeScript, Java, and Spring Boot. I turn complex requirements into thoughtful interfaces and dependable applications.",
+    "I’m a Software Engineer at Accenture with 3 years of experience building enterprise BFSI applications. I work across React and TypeScript frontend development, Java and Spring Boot backend services, REST API integration, automated testing, and production support.",
   aboutHeading: "Building with purpose.",
   aboutSubheading: "Engineering with impact.",
   aboutIntro:
@@ -14,9 +14,9 @@ export const personal = {
     "I’m a Packaged App Development Analyst at Accenture with 3 years of experience building enterprise applications. My journey has been driven by a simple interest: understanding how software works end to end, then turning complex requirements into experiences that feel intuitive and systems teams can rely on.",
     "In my current role, I work on enterprise banking applications, translating business requirements and JIRA stories into maintainable features. From shaping React and TypeScript interfaces to developing Java and Spring Boot services, I collaborate with cross-functional teams through development, testing, code reviews, and production issue investigation.",
     "I’m comfortable moving between the frontend and backend. I build component-driven interfaces with React, Redux Toolkit, RTK Query, and Material UI, and develop REST APIs using Spring Boot, Spring Data JPA, DTOs, request validation, centralized exception handling, and JWT-based security. PostgreSQL, API integration, and end-to-end feature development help me connect the pieces into a complete solution.",
-    "Quality is part of how I build, not something I leave until the end. I write tests with Vitest, React Testing Library, JUnit, and Mockito, and have improved frontend test coverage from 89% to 95%. I’ve also helped reduce transaction-related defects by 50% and cut a Micro Frontend portfolio build from 40 minutes to 30. These experiences have taught me to look beyond whether a feature works and ask whether it is reliable, maintainable, and efficient.",
+    "Quality is part of how I build, not something I leave until the end. I write tests with Vitest, React Testing Library, JUnit, and Mockito, and have improved frontend test coverage from 89% to 95%. I’ve also helped reduce transaction-related defects by 50%, cut a Micro Frontend portfolio build from 40 minutes to 30, and reduce backend test execution time by 20%. These experiences have taught me to look beyond whether a feature works and ask whether it is reliable, maintainable, and efficient.",
     "Outside my day-to-day work, I build full-stack projects that let me explore the complete development lifecycle, including authentication, authorization, CRUD workflows, email-based password recovery, frontend-backend integration, automated testing, Docker, and CI/CD with GitHub Actions. I enjoy using these projects to deepen my understanding of architecture and practical engineering decisions.",
-    "I’m continuing to grow in backend engineering, system design, software architecture, and data structures and algorithms. My goal is to build software that solves real problems, scales thoughtfully, and remains easy for people and teams to work with.",
+    "My contributions have been recognized through the ACE Award – AI Productivity Catalyst, the Star Performer Award, and my promotion to Packaged App Development Analyst. I’m continuing to grow in backend engineering, system design, software architecture, and data structures and algorithms, with the goal of building software that solves real problems and remains dependable as it grows.",
   ],
   aboutSkills: [
     "React.js",
@@ -45,6 +45,18 @@ export const personal = {
     "Vite",
     "Webpack",
     "Agile",
+    "OpenAPI",
+    "Swagger",
+    "Maven",
+    "Microservices",
+    "AWS CodePipeline",
+    "SonarQube",
+    "Datadog",
+    "Splunk",
+    "GitHub Copilot",
+    "Claude",
+    "ChatGPT",
+    "Gemini",
   ],
   about:
     "My work spans enterprise banking applications and independent full-stack projects. I enjoy moving between frontend experience and backend implementation, understanding the complete problem, and finding improvements that make software more dependable.",
@@ -54,7 +66,7 @@ export const personal = {
   github: "https://github.com/Archishmaan74",
   linkedin: "https://www.linkedin.com/in/archishmaan-upadhyaya-880642156/",
   resume:
-    "https://drive.google.com/file/d/1X9U-Pub_8RO3snAh81pSnDdADfq_IHf1/view?usp=sharing",
+    "https://drive.google.com/file/d/1CX2rzlbgApBC-zFROcVKWVJpPyk8eFaR/view?usp=sharing",
   yearsExperience: "3+ years",
   focus: "Full-stack",
   quality: "Quality-first",
